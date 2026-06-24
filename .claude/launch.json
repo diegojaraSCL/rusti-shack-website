@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "rusti-shack",
+      "runtimeExecutable": "cmd.exe",
+      "runtimeArgs": ["/c", "C:\\Users\\jarab\\OneDrive\\Escritorio\\The Rusti Shack Website\\start-dev.cmd"],
+      "port": 3000
+    }
+  ]
+}

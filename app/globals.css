@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-sand-50 text-navy-800;
+  }
+}
+
+@layer utilities {
+  .text-sand-100 { color: #f5ecd7; }
+  .text-sand-200 { color: #e8d5b0; }
+  .bg-sand-50 { background-color: #fdf8ef; }
+  .bg-sand-100 { background-color: #f5ecd7; }
+  .bg-sand-200 { background-color: #e8d5b0; }
+  .border-sand-200 { border-color: #e8d5b0; }
+  .bg-navy-700 { background-color: #1a3a5c; }
+  .bg-navy-800 { background-color: #122b46; }
+  .bg-navy-900 { background-color: #0d2035; }
+  .text-navy-800 { color: #122b46; }
+  .bg-teal-500 { background-color: #2a9d8f; }
+  .hover\:bg-teal-600:hover { background-color: #1f7a6e; }
+  .text-teal-600 { color: #1f7a6e; }
+  .bg-coral-500 { background-color: #e8693a; }
+  .text-coral-500 { color: #e8693a; }
+}
